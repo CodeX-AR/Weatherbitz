@@ -1,0 +1,103 @@
+ 
+.hourly-container {
+    margin: 2rem 0 ;
+    font-family: "JetBrains Mono", monospace;
+    color: var(--text-dark);
+    box-sizing: border-box;
+    width: 100%;
+    overflow-x: hidden;
+    padding: 1.5rem 2rem;
+    gap: 1.2rem;
+    max-width: 900px;
+    background-color: var(--bg-light);
+    border-radius: 1rem;
+    border: 1px solid var(--border-light);
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  }
+  
+  .hourly-title {
+    font-size: 1rem;
+    font-weight: 600;
+    margin-right: 0.95rem;
+    color: var(--accent-light);
+    margin-bottom: 1rem;
+  }
+  
+  .hourly-scroll {
+    display: flex;
+    gap: 1rem;
+    padding: 1rem;
+    box-sizing: border-box;
+    scroll-snap-type: x mandatory;
+    width: 100%;
+    overflow-x: auto;
+    white-space: nowrap;
+    min-width: 100%;
+    scroll-behavior: smooth; 
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .hourly-scroll::-webkit-scrollbar {
+    display: none;
+  }
+  
+  .hour-box {
+    display: inline-block;
+    min-width: 70px;
+    text-align: center;
+    flex-shrink: 0;
+    padding-right: 1rem;
+    margin-right: 0.5rem;
+    border-right: 1px solid var(--border-light);
+    scroll-snap-align: start
+  }
+
+  .hour-box:last-child {
+    border-right: none;
+  }
+  
+  .hour-time {
+    font-size: 0.85rem;
+  }
+  
+  .hour-temp {
+    font-weight: 600;
+  }
+  
+  .hour-icon {
+    width: 40px;
+    height: 40px;
+  }
+
+  .hourly-item {
+    padding: 0 1rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+
+  @media (max-width: 600px) {
+    .hourly-scroll {
+      padding: 1rem;
+    }
+  }
+  
+  
+  /* dark mode */
+  body.dark .hour-box {
+    border-color: var(--border-dark);
+  }
+  
+  
+  body.dark .hourly-container {
+    color: var(--text-light);
+    background-color: var(--bg-dark);
+    border-color: var(--border-dark);
+  }
+  
+  body.dark .hourly-scroll {
+    background-color: var(--bg-dark);
+    border-color: var(--border-dark);
+  }
+  

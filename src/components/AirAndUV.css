@@ -1,0 +1,81 @@
+.air-uv-card {
+  background-color: var(--bg-light);
+  border: 1px solid var(--border-light);
+  border-radius: 1rem;
+  padding: 1.5rem;
+  font-family: "JetBrains Mono", monospace;
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.05);
+  max-width: 900px;
+}
+
+.air-uv-main {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+  flex-wrap: wrap;
+  gap: 2rem;
+}
+
+.air-aqi,
+.uv-info {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.label {
+  font-size: 1.3rem;
+  font-weight: 500;
+  color: var(--accent-light);
+}
+
+.aqi-value,
+.uv-value {
+  font-size: 1.6rem;
+  font-weight: 700;
+}
+
+.aqi-label,
+.uv-status {
+  color: var(--accent-light);
+  font-size: 1rem;
+  margin-top: 0.2rem;
+}
+
+.air-details {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1.25rem;
+  font-size: 0.85rem;
+  justify-content: flex-start;
+  color: var(--text-dark);
+  margin-left: 2rem;
+}
+
+.air-detail-line {
+  font-size: 0.9rem;
+  margin-left: 3rem;
+}
+
+.detail-label {
+  font-size: 0.95rem;
+  font-weight: 500;
+  margin-right: 0.4rem;
+}
+
+.detail-value {
+  font-size: 0.85rem;
+  font-weight: 400;
+  opacity: 0.8;
+}
+
+body.dark .air-uv-card {
+  background-color: var(--bg-dark);
+  color: var(--text-light);
+  border-color: var(--border-dark);
+}
+
+body.dark .uv-status {
+  color: var(--text-light);
+}

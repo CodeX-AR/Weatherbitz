@@ -1,0 +1,21 @@
+/* Global colors Variables */
+:root {
+    /* Light theme */
+    --bg-light: #e0f2fe;
+    --text-dark: #0f172a;
+    --blue-light: #38bdf8;
+    --blue-gradient-start: #0ea5e9;
+    --accent-gradient-end: #6366f1;
+    --border-light: #bae6fd;
+  
+    /* Slate shades */
+    --slate-400: #94a3b8;
+    --slate-500: #64748b;
+  
+    /* Dark theme */
+    --bg-dark: #0a0f1a;
+    --text-light: #f1f5f9;
+    --border-dark: #1e293b;
+    --button-dark: #2563eb;
+  
+  }

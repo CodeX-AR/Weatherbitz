@@ -1,0 +1,168 @@
+/* ==== GLOBAL RESET ==== */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* ==== HEADER STYLES ==== */
+.header {
+  width: 100%;
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  padding: 1rem 2rem;
+  background-color: var(--bg-light);
+  color: var(--text-dark);
+  font-family: 'JetBrains Mono', monospace;
+  border-bottom: 2px solid var(--border-light);
+  gap: 1rem;
+  color: var(--text-color);
+}
+
+/* ==== LOGO AREA ==== */
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.prompt {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--accent-light);
+  /* slate-500 */
+}
+
+.cloud-icon {
+  font-size: 1.5rem;
+  color: var(--accent-light);
+  /* sky-400 */
+}
+
+.logo h1 {
+  font-size: 1.9rem;
+  font-weight: 700;
+  background: linear-gradient(to right, var(--accent-gradient-start), var(--accent-gradient-end));
+  -webkit-text-fill-color: transparent;
+}
+
+/* ==== HEADER RIGHT CONTROLS ==== */
+.header-controls {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  justify-content: flex-end;
+}
+
+.search-input {
+  width: 100%;
+  padding: 0.5rem 1rem;
+  border: 1px solid var(--border-light);
+  border-radius: 0.5rem;
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.85rem;
+  background-color: var(--bg-light);
+  color: var(--text-dark);
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  
+}
+
+.search {
+  position: relative;
+  width: 100%;
+  max-width: 80%;
+}
+
+.search-button {
+  position: absolute;
+  right: 0.7rem;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  color: var(--accent-light);
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 0;
+  margin: 0;
+  line-height: 1;
+}
+
+.search-button:hover {
+  text-decoration: none;
+  transform: translateY(-50%) scale(1.25);
+}
+
+.search-button:active {
+  transform: translateY(-50%);
+}
+
+.search-input:focus,
+.search-input:active {
+  border: 1px solid var(--border-light);
+  outline: none;
+}
+
+.search-button:focus {
+  outline: none;
+}
+
+body.dark .search-button {
+  background: none;
+  border: none;
+  color: var(--text-light);
+}
+
+/* ==== DARK MODE & UNIT TOGGLE ==== */
+
+body.dark .prompt{
+  color: var(--text-light);
+}
+
+.unit-toggle {
+  display: flex;
+  gap: 0.25rem;
+}
+
+.unit-toggle button,
+.dark-mode-toggle {
+  background-color: transparent;
+  border: none;
+  cursor: pointer;
+  color: var(--text-dark);
+  font-size: 0.95rem;
+  padding: 0.4rem 0.6rem;
+  border-radius: 6px;
+  transition: background-color 0.2s ease;
+  border: 1px solid var(--border-light);
+  border-radius: 0.5rem;
+  border-radius: 6px;
+  border-width: 2px;
+  min-width: 48px;
+  min-height: 41px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+/* ==== DARK MODE OVERRIDES ==== */
+body.dark .header {
+  background-color: var(--bg-dark);
+  color: var(--text-light);
+  border-bottom: 2px solid var(--border-dark);
+}
+
+body.dark .unit-toggle button,
+body.dark .dark-mode-toggle {
+  color: var(--text-light);
+  border: 1px solid var(--border-dark);
+  border-radius: 0.5rem;
+
+}
+
+body.dark .search-input {
+  background-color: var(--bg-dark);
+  border-color: var(--border-dark);
+  color: var(--text-light);
+}

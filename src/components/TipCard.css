@@ -1,0 +1,28 @@
+.tip-card {
+    background-color: var(--bg-light);
+    border: 1px solid var(--border-light);
+    border-radius: 1rem;
+    padding: 1.5rem;
+    font-family: "JetBrains Mono", monospace;
+    color: var(--text-dark);
+    box-shadow: 0 0 8px rgba(0, 0, 0, 0.05);
+    min-height: 60%;
+  }
+  
+  .tip-card h4 {
+    margin-bottom: 4rem;
+    color: var(--accent-light);
+    text-align: center;
+  }
+
+  .tip-card p {
+   margin-top: 4rem;
+   text-align: center;
+  }
+  
+  body.dark .tip-card {
+    background-color: var(--bg-dark);
+    color: var(--text-light);
+    border-color: var(--border-dark);
+  }
+  
