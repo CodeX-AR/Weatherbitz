@@ -17,7 +17,8 @@ const AirAndUV = ({ airData, uvValue }) => {
     if (uv <= 2) return "Low";
     if (uv <= 5) return "Moderate";
     if (uv <= 7) return "High";
-    return "Very High";
+    if (uv > 7) return "Very High";
+    return "Unknown";
   };
 
   const aqiStatus = getAqiStatus(aqi);
@@ -37,40 +38,40 @@ const AirAndUV = ({ airData, uvValue }) => {
 
         {/* UV Section */}
         <div className="uv-info">
-        <span className="label">UV Index:</span>
+          <span className="label">UV Index:</span>
           <span className="uv-value">{uvValue}</span>
           <span className="uv-status">{uvStatus}</span>
           <Sun size={20} />
         </div>
-        </div>
+      </div>
 
-        {/* AQI Details */}
-        <div className="air-details">
-          <div className="air-detail-line">
+      {/* AQI Details */}
+      <div className="air-details">
+        <div className="air-detail-line">
           <span className="detail-label">PM2.5:</span>
           <span className="detail-value">{pm25}</span>
-          </div>
+        </div>
 
-          <div className="air-detail-line">
+        <div className="air-detail-line">
           <span className="detail-label">PM10:</span>
           <span className="detail-value">{pm10}</span>
-          </div>
+        </div>
 
-          <div className="air-detail-line">
+        <div className="air-detail-line">
           <span className="detail-label">CO:</span>
           <span className="detail-value">{co}</span>
-          </div>
+        </div>
 
-          <div className="air-detail-line">
+        <div className="air-detail-line">
           <span className="detail-label">NO₂:</span>
           <span className="detail-value">{no2}</span>
-          </div>
+        </div>
 
-          <div className="air-detail-line">
+        <div className="air-detail-line">
           <span className="detail-label">O₃:</span>
           <span className="detail-value">{o3}</span>
-          </div>
         </div>
+      </div>
     </div>
   );
 };
