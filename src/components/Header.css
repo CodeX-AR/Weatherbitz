@@ -127,6 +127,28 @@ body.dark .prompt{
   gap: 0.25rem;
 }
 
+.autocomplete-dropdown {
+  position: absolute;
+  background: var(--accent-light);
+  border: 1px solid var(--border-light);
+  border-radius: 4px;
+  margin-top: 4px;
+  max-height: 150px;
+  overflow-y: auto;
+  width: 100%;
+  z-index: 100;
+  background-color: var(--bg-light);
+}
+
+.autocomplete-dropdown li {
+  padding: 8px 12px;
+  cursor: pointer;
+}
+
+.autocomplete-dropdown li:hover {
+  background-color: var(--accent-light, #f0f0f0);
+}
+
 .unit-toggle button,
 .dark-mode-toggle {
   background-color: transparent;

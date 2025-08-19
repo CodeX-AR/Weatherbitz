@@ -1,3 +1,4 @@
+/* Existing desktop styles remain unchanged */
 .air-uv-card {
   background-color: var(--bg-light);
   border: 1px solid var(--border-light);
@@ -78,4 +79,94 @@ body.dark .air-uv-card {
 
 body.dark .uv-status {
   color: var(--text-light);
+}
+
+body.dark .air-detail-line{
+  color: var(--text-light);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .air-uv-card {
+    padding: 1rem;
+    max-width: 100%;
+  }
+
+  .air-uv-main {
+    flex-direction: column;
+    gap: 1rem;
+    margin-bottom: 1rem;
+  }
+
+  .air-aqi,
+  .uv-info {
+    gap: 0.3rem;
+    flex-wrap: wrap;
+  }
+
+  .label {
+    font-size: 1.1rem;
+  }
+
+  .aqi-value,
+  .uv-value {
+    font-size: 1.4rem;
+  }
+
+  .aqi-label,
+  .uv-status {
+    font-size: 0.9rem;
+  }
+
+  .air-details {
+    margin-left: 0;
+    gap: 0.5rem 0.8rem;
+    font-size: 0.8rem;
+  }
+
+  .air-detail-line {
+    margin-left: 1rem;
+    font-size: 0.85rem;
+  }
+
+  .detail-label {
+    font-size: 0.9rem;
+  }
+
+  .detail-value {
+    font-size: 0.8rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .air-uv-main {
+    gap: 0.5rem;
+  }
+
+  .label {
+    font-size: 1rem;
+  }
+
+  .aqi-value,
+  .uv-value {
+    font-size: 1.2rem;
+  }
+
+  .aqi-label,
+  .uv-status {
+    font-size: 0.8rem;
+  }
+
+  .air-detail-line {
+    margin-left: 0.5rem;
+    font-size: 0.8rem;
+  }
+
+  .detail-label {
+    font-size: 0.85rem;
+  }
+
+  .detail-value {
+    font-size: 0.75rem;
+  }
 }
