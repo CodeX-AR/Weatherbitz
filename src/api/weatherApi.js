@@ -2,7 +2,7 @@ import axios from 'axios';
 
 // Base URL from the backend
 const API = axios.create({
-  baseURL: "http://localhost:5000/api/weather", // adjust if deployed
+  baseURL:  import.meta.env.VITE_BACKEND_URL, // adjust if deployed
 });
 
 // GET Current Weather
